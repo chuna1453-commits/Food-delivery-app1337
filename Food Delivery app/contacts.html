@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacts - Foody</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!--HEADER PART -->
+    <header>
+        <nav class="navbar flex between wrapper">
+            <a href="index.html" class="logo">Foody</a>
+
+            <!--desktop menu-->
+            <ul class="navlist flex gap-3">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="support.html">Support</a></li>
+                <li><a href="contacts.html" class="active-nav">Contacts</a></li>
+            </ul>
+
+            <div class="desktop-action flex gap-2">
+                <a href="#" class="cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-value">0</span>
+                </a>
+                <a href="#" class="btn" onclick="openLogin(); return false;">
+                    Login 
+                    &nbsp;
+                    <i class="fa-solid fa-arrow-right-to-bracket"></i>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!--sections part-->
+    <main>
+        <section class="page-hero-section">
+            <div class="wrapper">
+                <h1>Contact Us</h1>
+                <p>We'd love to hear from you. Get in touch with our team anytime</p>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="contact-section">
+            <div class="wrapper p-top">
+                <div class="contact-content flex gap-4">
+                    <div class="contact-info">
+                        <div class="contact-card">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            <h3>Our Location</h3>
+                            <p>123 Food Street<br>New York, NY 10001<br>USA</p>
+                        </div>
+
+                        <div class="contact-card">
+                            <i class="fa-solid fa-phone"></i>
+                            <h3>Phone</h3>
+                            <p>+1 (555) 123-4567<br>+1 (555) 987-6543<br>Available 24/7</p>
+                        </div>
+
+                        <div class="contact-card">
+                            <i class="fa-solid fa-envelope"></i>
+                            <h3>Email</h3>
+                            <p>support@foody.com<br>hello@foody.com<br>careers@foody.com</p>
+                        </div>
+
+                        <div class="contact-card">
+                            <i class="fa-solid fa-clock"></i>
+                            <h3>Working Hours</h3>
+                            <p>Monday - Friday: 10:00 AM - 9:00 PM<br>Saturday - Sunday: 10:00 AM - 11:00 PM<br>Holidays: Same as weekends</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper">
+                        <h2>Send us a Message</h2>
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <input type="text" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" placeholder="Subject" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea rows="6" placeholder="Your Message" required></textarea>
+                            </div>
+                            <button type="submit" class="btn">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MAP SECTION -->
+        <section class="map-section">
+            <div class="wrapper p-top">
+                <div class="text-center margin-bottom">
+                    <h2>Find Us on Map</h2>
+                </div>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.1523641010586!2d-74.00601512346819!3d40.712776!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a27c8b38f8f%3A0x3d8d4512f3c8b3c4!2s123%20Main%20Street%2C%20New%20York%2C%20NY%2010001!5e0!3m2!1sen!2sus!4v1234567890" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ SECTION -->
+        <section class="faq-section">
+            <div class="wrapper p-top">
+                <div class="text-center margin-bottom">
+                    <h2>Frequently Asked Questions</h2>
+                </div>
+
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h3>What are your delivery times?</h3>
+                        <p>We typically deliver within 30 minutes of order confirmation. However, delivery times may vary depending on your location and current demand.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>What payment methods do you accept?</h3>
+                        <p>We accept all major credit cards, debit cards, digital wallets (Apple Pay, Google Pay), and cash on delivery options.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>Can I cancel my order?</h3>
+                        <p>Orders can be cancelled within 5 minutes of placement. Once the restaurant starts preparing your meal, cancellation may not be possible.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>Do you offer catering services?</h3>
+                        <p>Yes! We offer catering services for events and parties. Please contact our catering team for more details and custom quotes.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>How can I track my order?</h3>
+                        <p>Once your order is confirmed, you'll receive real-time tracking updates via SMS and through our mobile app.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>What if I'm not satisfied with my order?</h3>
+                        <p>Your satisfaction is our priority. If you're not happy, contact us immediately and we'll resolve the issue or offer a refund.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!--Footer part-->
+    <footer class="footer">
+        <div class="wrapper">
+            <div class="footer-content flex gap-4">
+                <div class="footer-section">
+                    <h3>About Foody</h3>
+                    <p>Your favorite food delivery service. Fast, fresh, and delicious!</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links flex gap-2">
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Foody. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span onclick="closeLogin()" class="close">&times;</span>
+            <h2>Login to Foody</h2>
+            <form id="loginForm">
+                <input type="email" placeholder="Enter your email" required>
+                <input type="password" placeholder="Enter your password" required>
+                <button type="submit" class="btn modal-btn">Login</button>
+            </form>
+            <p class="modal-footer">Don't have an account? <a href="#" onclick="switchToSignup(); return false;" class="link">Sign Up</a></p>
+        </div>
+    </div>
+
+    <!-- Sign Up Modal -->
+    <div id="signupModal" class="modal">
+        <div class="modal-content">
+            <span onclick="closeSignUp()" class="close">&times;</span>
+            <h2>Sign Up to Foody</h2>
+            <form id="signupForm">
+                <input type="text" placeholder="Enter your full name" required>
+                <input type="email" placeholder="Enter your email" required>
+                <input type="password" placeholder="Enter your password" required>
+                <input type="password" placeholder="Confirm Password" required>
+                <button type="submit" class="btn modal-btn">Sign Up</button>
+            </form>
+            <p class="modal-footer">Already have an account? <a href="#" onclick="switchToLogin(); return false;" class="link">Login</a></p>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="auth/auth.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

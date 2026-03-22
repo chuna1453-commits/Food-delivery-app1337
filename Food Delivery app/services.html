@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Foody</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!--HEADER PART -->
+    <header>
+        <nav class="navbar flex between wrapper">
+            <a href="index.html" class="logo">Foody</a>
+
+            <!--desktop menu-->
+            <ul class="navlist flex gap-3">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="services.html" class="active-nav">Services</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="support.html">Support</a></li>
+            </ul>
+
+            <div class="desktop-action flex gap-2">
+                <a href="#" class="cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-value">0</span>
+                </a>
+                <a href="#" class="btn" onclick="openLogin(); return false;">
+                    Login 
+                    &nbsp;
+                    <i class="fa-solid fa-arrow-right-to-bracket"></i>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!--sections part-->
+    <main>
+        <section class="page-hero-section">
+            <div class="wrapper">
+                <h1>Our Services</h1>
+                <p>Experience the best food delivery service with fast and fresh meals</p>
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section class="services-section">
+            <div class="wrapper p-top">
+                <div class="text-center">
+                    <h5>What We Offer</h5>
+                    <h2>Premium Services</h2>
+                </div>
+
+                <div class="services flex gap-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-clock"></i>
+                        </div>
+                        <h3>Fast Delivery</h3>
+                        <p>Get your food delivered in just 30 minutes. We guarantee quick and timely service to your doorstep.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <h3>Best Quality</h3>
+                        <p>We source the freshest ingredients and prepare every meal with care to ensure the highest quality.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <h3>24/7 Support</h3>
+                        <p>Our customer support team is available around the clock to help with any queries or concerns.</p>
+                    </div>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-feature">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-lock"></i>
+                        </div>
+                        <h3>Secure Payments</h3>
+                        <p>Your payment information is protected with industry-leading encryption and security protocols.</p>
+                    </div>
+
+                    <div class="service-feature">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+                        <h3>Eco-Friendly</h3>
+                        <p>We use sustainable and recyclable packaging to minimize our environmental impact.</p>
+                    </div>
+
+                    <div class="service-feature">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                        </div>
+                        <h3>Real-Time Tracking</h3>
+                        <p>Track your order in real-time and know exactly when your food will arrive at your door.</p>
+                    </div>
+
+                    <div class="service-feature">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-gift"></i>
+                        </div>
+                        <h3>Special Offers</h3>
+                        <p>Get exclusive deals, discounts, and loyalty rewards on every order you place.</p>
+                    </div>
+
+                    <div class="service-feature">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-utensils"></i>
+                        </div>
+                        <h3>Variety of Cuisines</h3>
+                        <p>Choose from a wide variety of cuisines including Indian, Chinese, Italian, Japanese, and more.</p>
+                    </div>
+
+                    <div class="service-feature">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-mobile"></i>
+                        </div>
+                        <h3>Mobile App</h3>
+                        <p>Download our app for easy ordering, faster checkout, and exclusive app-only deals and offers.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHY CHOOSE US -->
+        <section class="why-choose-section">
+            <div class="wrapper p-top">
+                <div class="text-center">
+                    <h2>Why Choose Foody?</h2>
+                </div>
+                <div class="why-grid flex gap-4">
+                    <div class="why-item">
+                        <h3><i class="fa-solid fa-check-circle"></i> Trusted by Thousands</h3>
+                        <p>Join thousands of satisfied customers who trust Foody for their daily food delivery needs.</p>
+                    </div>
+                    <div class="why-item">
+                        <h3><i class="fa-solid fa-check-circle"></i> Quality Guaranteed</h3>
+                        <p>Every meal is prepared fresh and delivered hot. If not satisfied, we'll make it right.</p>
+                    </div>
+                    <div class="why-item">
+                        <h3><i class="fa-solid fa-check-circle"></i> Fair Pricing</h3>
+                        <p>No hidden charges. Transparent pricing with the best value for your money.</p>
+                    </div>
+                    <div class="why-item">
+                        <h3><i class="fa-solid fa-check-circle"></i> Easy Ordering</h3>
+                        <p>Simple, user-friendly interface that makes ordering your favorite food effortless.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="order-highlight-section">
+            <div class="wrapper p-top">
+                <div class="order-highlight-card">
+                    <div class="order-highlight-text">
+                        <h5>Order Food</h5>
+                        <h2>Start Your Food Order in Minutes</h2>
+                        <p>Pick your favorite dishes, add them to cart, enter delivery details, and place your order from one smooth checkout flow.</p>
+                        <div class="order-step-list">
+                            <span><i class="fa-solid fa-utensils"></i> Select meals</span>
+                            <span><i class="fa-solid fa-cart-shopping"></i> Add to cart</span>
+                            <span><i class="fa-solid fa-location-dot"></i> Add address</span>
+                            <span><i class="fa-solid fa-credit-card"></i> Order now</span>
+                        </div>
+                        <a href="menu.html#checkout" class="btn">Order Food Now</a>
+                    </div>
+                    <div class="order-highlight-image">
+                        <img src="images/paneer-butter-masala.webp" alt="Order food online">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!--Footer part-->
+    <footer class="footer">
+        <div class="wrapper">
+            <div class="footer-content flex gap-4">
+                <div class="footer-section">
+                    <h3>About Foody</h3>
+                    <p>Your favorite food delivery service. Fast, fresh, and delicious!</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links flex gap-2">
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Foody. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span onclick="closeLogin()" class="close">&times;</span>
+            <h2>Login to Foody</h2>
+            <form id="loginForm">
+                <input type="email" placeholder="Enter your email" required>
+                <input type="password" placeholder="Enter your password" required>
+                <button type="submit" class="btn modal-btn">Login</button>
+            </form>
+            <p class="modal-footer">Don't have an account? <a href="#" onclick="switchToSignup(); return false;" class="link">Sign Up</a></p>
+        </div>
+    </div>
+
+    <!-- Sign Up Modal -->
+    <div id="signupModal" class="modal">
+        <div class="modal-content">
+            <span onclick="closeSignUp()" class="close">&times;</span>
+            <h2>Sign Up to Foody</h2>
+            <form id="signupForm">
+                <input type="text" placeholder="Enter your full name" required>
+                <input type="email" placeholder="Enter your email" required>
+                <input type="password" placeholder="Enter your password" required>
+                <input type="password" placeholder="Confirm Password" required>
+                <button type="submit" class="btn modal-btn">Sign Up</button>
+            </form>
+            <p class="modal-footer">Already have an account? <a href="#" onclick="switchToLogin(); return false;" class="link">Login</a></p>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="auth/auth.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

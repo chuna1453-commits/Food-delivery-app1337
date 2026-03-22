@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment - Foody</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+        <nav class="navbar flex between wrapper">
+            <a href="index.html" class="logo">Foody</a>
+            <ul class="navlist flex gap-3">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="support.html">Support</a></li>
+            </ul>
+            <div class="desktop-action flex gap-2">
+                <a href="menu.html#checkout" class="cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-value">0</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero-section">
+            <div class="wrapper">
+                <h1>UPI Payment</h1>
+                <p>Complete your payment to confirm order delivery.</p>
+            </div>
+        </section>
+
+        <section class="support-section tracking-modern-section">
+            <div class="wrapper p-top">
+                <div class="checkout-grid single-col">
+                    <div class="checkout-card payment-page-card">
+                        <h3>Order Payment</h3>
+                        <p id="paymentPageOrderInfo" class="payment-order-info" style="display: none;">
+                            Order <strong id="paymentOrderId"></strong> | Total <strong id="paymentAmount"></strong>
+                        </p>
+                        <form id="paymentPageForm">
+                            <input id="paymentOrderHidden" type="hidden">
+                            <div class="payment-method-switch modern-method-switch">
+                                <label class="payment-option active-method">
+                                    <input type="radio" name="paymentChoice" value="UPI" checked>
+                                    <span class="payment-option-icon"><i class="fa-solid fa-mobile-screen-button"></i></span>
+                                    <span class="payment-option-text">UPI</span>
+                                </label>
+                                <label class="payment-option">
+                                    <input type="radio" name="paymentChoice" value="Card">
+                                    <span class="payment-option-icon"><i class="fa-regular fa-credit-card"></i></span>
+                                    <span class="payment-option-text">Card</span>
+                                </label>
+                            </div>
+                            <div id="upiFields">
+                                <input type="text" id="upiId" placeholder="UPI ID (example: name@upi)">
+                                <div class="qr-demo">
+                                    <p>OR Scan QR Code</p>
+                                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=170x170&data=upi://pay" alt="UPI QR Code">
+                                </div>
+                            </div>
+                            <div id="cardFields" style="display: none;">
+                                <input type="text" id="cardHolder" placeholder="Card holder name">
+                                <input type="text" id="cardNumber" placeholder="Card number">
+                            </div>
+                            <button type="submit" class="btn">Pay Now</button>
+                            <p id="paymentPageResult" class="form-message"></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

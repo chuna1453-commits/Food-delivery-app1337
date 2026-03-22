@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - Foody</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+        <nav class="navbar flex between wrapper">
+            <a href="index.html" class="logo">Foody</a>
+            <ul class="navlist flex gap-3">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="support.html" class="active-nav">Support</a></li>
+            </ul>
+            <div class="desktop-action flex gap-2">
+                <a href="menu.html#checkout" class="cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-value">0</span>
+                </a>
+                <a href="#" class="btn" onclick="openLogin(); return false;">
+                    Login 
+                    &nbsp;
+                    <i class="fa-solid fa-arrow-right-to-bracket"></i>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero-section">
+            <div class="wrapper">
+                <h1>Customer Support</h1>
+                <p>Raise tickets, include your Order ID, and use live chat demo.</p>
+            </div>
+        </section>
+
+        <section class="support-section customer-support-section support-modern-section">
+            <div class="wrapper p-top">
+                <div class="support-split support-page-grid">
+                    <div class="support-info-card">
+                        <h3>Contact Support</h3>
+                        <p><strong>Email:</strong> support@foody.in</p>
+                        <p><strong>Phone:</strong> +91 90000 12345</p>
+                        <p>Include your Order ID for faster resolution.</p>
+                    </div>
+
+                    <form id="supportForm" class="tracking-form support-form-card">
+                        <h3>Create Support Ticket</h3>
+                        <input type="text" id="supportName" placeholder="Name" required>
+                        <input type="email" id="supportEmail" placeholder="Email" required>
+                        <input type="text" id="supportOrderId" placeholder="Order ID (optional)">
+                        <textarea id="supportMessage" placeholder="Message" required></textarea>
+                        <button type="submit" class="btn">Submit Ticket</button>
+                        <p id="supportResult" class="form-message"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="support-section tracking-modern-section">
+            <div class="wrapper p-top">
+                <div class="text-center">
+                    <h5>Live Chat Demo</h5>
+                    <h2>Quick Chat Assistant</h2>
+                </div>
+                <div class="chat-card">
+                    <div id="chatFeed" class="chat-feed">
+                        <div class="chat-bubble bot">Support agent: Hello, how can we help today?</div>
+                    </div>
+                    <form id="liveChatForm" class="chat-form">
+                        <input id="chatInput" type="text" placeholder="Type your message..." required>
+                        <button type="submit" class="btn">Send</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span onclick="closeLogin()" class="close">&times;</span>
+            <h2>Login to Foody</h2>
+            <form id="loginForm">
+                <input type="email" placeholder="Enter your email" required>
+                <input type="password" placeholder="Enter your password" required>
+                <button type="submit" class="btn modal-btn">Login</button>
+            </form>
+            <p class="modal-footer">Don't have an account? <a href="#" onclick="switchToSignup(); return false;" class="link">Sign Up</a></p>
+        </div>
+    </div>
+
+    <div id="signupModal" class="modal">
+        <div class="modal-content">
+            <span onclick="closeSignUp()" class="close">&times;</span>
+            <h2>Sign Up to Foody</h2>
+            <form id="signupForm">
+                <input type="text" placeholder="Enter your full name" required>
+                <input type="email" placeholder="Enter your email" required>
+                <input type="password" placeholder="Enter your password" required>
+                <input type="password" placeholder="Confirm Password" required>
+                <button type="submit" class="btn modal-btn">Sign Up</button>
+            </form>
+            <p class="modal-footer">Already have an account? <a href="#" onclick="switchToLogin(); return false;" class="link">Login</a></p>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="auth/auth.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

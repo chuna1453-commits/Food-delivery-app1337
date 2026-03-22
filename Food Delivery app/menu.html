@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Foody</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+        <nav class="navbar flex between wrapper">
+            <a href="index.html" class="logo">Foody</a>
+            <ul class="navlist flex gap-3">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html" class="active-nav">Menu</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="support.html">Support</a></li>
+                <li><a href="contacts.html">Contacts</a></li>
+            </ul>
+            <div class="desktop-action flex gap-2">
+                <a href="#checkout" class="cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-value">0</span>
+                </a>
+                <a href="#" class="btn" onclick="openLogin(); return false;">
+                    Login 
+                    &nbsp;
+                    <i class="fa-solid fa-arrow-right-to-bracket"></i>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="menu-hero-section">
+            <div class="wrapper">
+                <h1>Choose Veg and Non-Veg Foods</h1>
+                <p>Add to cart, place order, pay by UPI, and track delivery in real time.</p>
+            </div>
+        </section>
+
+        <section class="menu-section indian-showcase">
+            <div class="wrapper">
+                <div class="indian-showcase-grid">
+                    <article class="indian-showcase-card">
+                        <img src="images/paneer-butter-masala.webp" alt="Indian veg food">
+                        <div>
+                            <h3>Indian Veg Specials</h3>
+                            <p>Paneer gravies, dosa, biryani, and more classic vegetarian dishes.</p>
+                        </div>
+                    </article>
+                    <article class="indian-showcase-card">
+                        <img src="images/butter-chicken-recipe-500x500.jpg" alt="Indian non veg food">
+                        <div>
+                            <h3>Indian Non-Veg Specials</h3>
+                            <p>Butter chicken, fish curry, and dum biryani inspired selections.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="menu-section">
+            <div class="wrapper p-top">
+                <div class="text-center">
+                    <h5>Menu</h5>
+                    <h2>Fresh Food Collection</h2>
+                </div>
+                <div class="menu-tabs flex gap-2 center">
+                    <button class="btn menu-filter active-filter" data-filter="all">All</button>
+                    <button class="btn menu-filter" data-filter="veg">Veg</button>
+                    <button class="btn menu-filter" data-filter="nonveg">Non-Veg</button>
+                </div>
+                <div id="menuCards" class="menu-row"></div>
+            </div>
+        </section>
+
+        <section id="checkout" class="support-section delivery-flow-section">
+            <div class="wrapper p-top">
+                <div class="text-center">
+                    <h5>Order Now</h5>
+                    <h2>Modern Delivery Checkout</h2>
+                </div>
+                <div class="delivery-flow-strip">
+                    <div><i class="fa-solid fa-basket-shopping"></i> Add to cart</div>
+                    <div><i class="fa-solid fa-location-dot"></i> Add address</div>
+                    <div><i class="fa-solid fa-credit-card"></i> Pay securely</div>
+                    <div><i class="fa-solid fa-truck-fast"></i> Track live status</div>
+                </div>
+                <div class="checkout-grid">
+                    <div class="checkout-card">
+                        <h3>Your Live Cart</h3>
+                        <div id="cartItems" class="cart-items"></div>
+                        <div class="cart-total-line"><strong>Subtotal:</strong> <span id="subtotalValue">Rs. 0</span></div>
+                        <div class="cart-total-line"><strong>Delivery:</strong> <span>Rs. 40</span></div>
+                        <div class="cart-total-line grand-total"><strong>Total:</strong> <span id="totalValue">Rs. 40</span></div>
+                    </div>
+                    <form id="checkoutForm" class="checkout-card">
+                        <h3>Delivery Details</h3>
+                        <input type="text" id="customerName" placeholder="Customer name" required>
+                        <input type="tel" id="customerPhone" maxlength="10" placeholder="Phone number (10 digits)" required>
+                        <textarea id="customerAddress" placeholder="Delivery address" required></textarea>
+                        <button type="submit" class="btn">Place Order</button>
+                        <p id="orderResult" class="form-message"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="support-section tracking-modern-section">
+            <div class="wrapper p-top">
+                <div class="text-center">
+                    <h5>Track Order</h5>
+                    <h2>Real-Time Delivery Journey</h2>
+                </div>
+                <form id="trackingForm" class="tracking-form">
+                    <input type="text" id="trackingOrderId" placeholder="Enter order id (example: FD12345)" required>
+                    <button type="submit" class="btn">Track</button>
+                </form>
+                <div id="trackingResult" class="tracking-result"></div>
+            </div>
+        </section>
+
+        <section class="support-section customer-support-section support-modern-section">
+            <div class="wrapper p-top">
+                <div class="text-center">
+                    <h5>Need Help?</h5>
+                    <h2>Open Support Center</h2>
+                </div>
+                <div class="support-split">
+                    <div class="support-info-card">
+                        <h3>Support Hub</h3>
+                        <p>Delivery delay, payment issue, wrong order, or quality issue.</p>
+                        <div class="support-quick-grid">
+                            <div><i class="fa-solid fa-headset"></i> 24x7 Chat Care</div>
+                            <div><i class="fa-solid fa-bolt"></i> Fast Escalation</div>
+                            <div><i class="fa-solid fa-shield-heart"></i> Safe Resolution</div>
+                        </div>
+                        <p><strong>Phone:</strong> +91 90000 12345</p>
+                        <p><strong>Email:</strong> support@foody.in</p>
+                    </div>
+                    <div class="tracking-form support-form-card">
+                        <h3>Separate Support Page</h3>
+                        <p>Use the dedicated support page for ticket creation and live chat demo.</p>
+                        <a class="btn" href="support.html">Go to Support</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span onclick="closeLogin()" class="close">&times;</span>
+            <h2>Login to Foody</h2>
+            <form id="loginForm">
+                <input type="email" placeholder="Enter your email" required>
+                <input type="password" placeholder="Enter your password" required>
+                <button type="submit" class="btn modal-btn">Login</button>
+            </form>
+            <p class="modal-footer">Don't have an account? <a href="#" onclick="switchToSignup(); return false;" class="link">Sign Up</a></p>
+        </div>
+    </div>
+
+    <div id="signupModal" class="modal">
+        <div class="modal-content">
+            <span onclick="closeSignUp()" class="close">&times;</span>
+            <h2>Sign Up to Foody</h2>
+            <form id="signupForm">
+                <input type="text" placeholder="Enter your full name" required>
+                <input type="email" placeholder="Enter your email" required>
+                <input type="password" placeholder="Enter your password" required>
+                <input type="password" placeholder="Confirm Password" required>
+                <button type="submit" class="btn modal-btn">Sign Up</button>
+            </form>
+            <p class="modal-footer">Already have an account? <a href="#" onclick="switchToLogin(); return false;" class="link">Login</a></p>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="auth/auth.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+[
+  {
+    "ticket_id": "SUP-D7F981B",
+    "created_at": "2026-02-25T16:52:14.076160+05:30",
+    "name": "Help User",
+    "email": "help@example.com",
+    "order_id": "",
+    "message": "Need support",
+    "status": "Open"
+  }
+]
